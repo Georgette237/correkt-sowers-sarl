@@ -106,3 +106,9 @@ HTML5, CSS3, JavaScript, jQuery 3.7.1. Logos de marque : [Simple Icons](https://
 ## Contact
 
 Correkt Sowers Sarl — Yaoundé, Centre, Cameroun
+
+## Version avec Vite (optionnelle)
+
+Cette version se compile avec `npm install` puis `npm run build`. Le dossier `dist/` contient alors le site complet (pages, `css/`, `js/`, `images/`), à publier tel quel.
+Les pages restent du HTML/JS classique : `vite.config.ts` les copie sans les réécrire, ainsi que le dossier `images/` (Vite ne le fait pas tout seul).
+Pour GitHub Pages, utiliser un workflow GitHub Actions qui lance `npm ci && npm run build` et publie `dist/`.
